@@ -4,6 +4,8 @@ A free macOS menu-bar utility that puts a movable tint box over a bright part of
 
 Dark mode works until someone shares a bright window in Zoom or Teams. Sunroom lets you dim that area locally while the rest of your desktop stays as it is. Position the box by hand, then lock it so clicks pass through to the app underneath.
 
+![Sunroom's web demo: a tint box dimming a bright window](docs/demo.png)
+
 [Download v0.1.0](https://sunroom.colefoster.ca/#setup) · [Try the web demo](https://sunroom.colefoster.ca/)
 
 ## Requirements
@@ -55,7 +57,7 @@ Install Apple’s Command Line Tools (`xcode-select --install`), then:
 
 ```sh
 git clone https://github.com/colefoster/sunroom.git
-cd Sunglasses
+cd sunroom
 ./scripts/build-macos.sh
 ```
 
@@ -83,7 +85,7 @@ The public website and downloads are hosted on **Cloudflare Pages**. See [deploy
 - `windows/` — deferred Windows prototype; no supported Windows download.
 - `comparison/`, `site-opus/` — archived design alternatives and evaluation evidence.
 
-The repository keeps the original **Sunglasses** URL so existing links keep working.
+The repository was renamed from **Sunglasses**; old links redirect here.
 
 ## License
 
